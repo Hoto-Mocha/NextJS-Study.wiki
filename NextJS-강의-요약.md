@@ -46,3 +46,16 @@ map 안의 함수에서 return을 사용하면 return한 값을 배열로 담아
 `결과 배열 = 배열변수명.map((변수, 인덱스) => {return 10})`
 
 > 결과 배열: [10, 10, 10]
+
+#6. 이미지 삽입
+1. 이미지 파일을 public 폴더 안에 넣는다.
+2. img 태그를 작성한 후 src 속성에 "/파일명.확장자"를 넣으면 된다.
+img 태그 대신 Image 컴포넌트를 활용하여 lazy loading, 사이즈 최적화, layout shift 방지 효과를 낼 수도 있다.
+
+Image 컴포넌트를 활용하려면 public 폴더에 있는 파일을 import해서 src 속성에 넣어줘야 제대로 작동한다. 경로만 넣으면 작동하지 않음.
+
+예시:
+
+`import 작명 from "/public/food0.png"`
+
+`<Image src={작명}/>`
