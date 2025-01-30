@@ -8,3 +8,6 @@
 7. globals.css와 page.moudle.css의 내용 싹 지우기
 -> NextJS 프로젝트 백지 상태 생성 완료
 # 2. 페이지 레이아웃
+Home에서 원하는 대로 HTML 태그와 css를 작성하여 메인 화면 꾸미기
+태그 클래스를 지정하는 경우 className=""으로 할 것
+변수를 사용할 때에는 {} 중괄호에 넣으면 됨
