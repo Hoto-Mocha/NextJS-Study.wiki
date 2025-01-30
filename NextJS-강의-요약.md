@@ -20,4 +20,11 @@ URL로 페이지를 나누는 행위를 Routing이라고 함. localhost:3000/mai
 이 때 app 하위에 생성한 폴더의 이름이 url이 된다. 폴더 이름이 main이면 그 안에 있는 page.js는 localhost:3000/main 접속 시 보여지는 것
 
 만약 /abc/def라는 url에 페이지를 생성하고 싶으면 app/abc/def 폴더 안에 page.js를 생성하고 그 페이지를 구성하면 된다.
-# 4. 
+# 4. 레이아웃 사용
+모든 페이지에 보일 HTML(예: 상단 메뉴바 등)은 모든 페이지에 해당 코드를 복붙하는 게 아니라 layout.js에 작성하는 것이 좋다.
+
+layout.js 작동 원리
+1. page.js 옆에 layout.js가 있으면 그걸로 page.js를 감싸서 보여 준다.
+2. 상위 폴더에 layout.js가 있으면 그걸로 page.js를 1번 더 감싸서 보여 준다.
+3. 그 상위 폴더에 layout.js가 있으면 그걸로 page.js를 1번 더 감싸서 보여 준다.
+4. 무한반복
