@@ -18,3 +18,6 @@ URL로 페이지를 나누는 행위를 Routing이라고 함. localhost:3000/mai
 3. page.js에 html을 사용하여 꾸미기
 
 이 때 app 하위에 생성한 폴더의 이름이 url이 된다. 폴더 이름이 main이면 그 안에 있는 page.js는 localhost:3000/main 접속 시 보여지는 것
+
+만약 /abc/def라는 url에 페이지를 생성하고 싶으면 app/abc/def 폴더 안에 page.js를 생성하고 그 페이지를 구성하면 된다.
+# 4. 
