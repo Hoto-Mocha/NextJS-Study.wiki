@@ -47,7 +47,7 @@ map 안의 함수에서 return을 사용하면 return한 값을 배열로 담아
 
 > 결과 배열: [10, 10, 10]
 
-#6. 이미지 삽입
+# 6. 이미지 삽입
 1. 이미지 파일을 public 폴더 안에 넣는다.
 2. img 태그를 작성한 후 src 속성에 "/파일명.확장자"를 넣으면 된다.
 img 태그 대신 Image 컴포넌트를 활용하여 lazy loading, 사이즈 최적화, layout shift 방지 효과를 낼 수도 있다.
@@ -59,3 +59,47 @@ Image 컴포넌트를 활용하려면 public 폴더에 있는 파일을 import�
 `import 작명 from "/public/food0.png"`
 
 `<Image src={작명}/>`
+
+Image 컴포넌트는 장점도 있지만 사용에 복잡한 점이 많기 때문에, 적절하게 선택하는 것이 좋다.
+
+# 7. 컴포넌트
+길고 복잡한 html을 한 단어로 축약하기 위한 것. 같은 구조의 html을 반복해서 사용하기 유용하다.
+
+컴포넌트 만드는 법
+1. function 작명(){}
+2. return (축약할 HTML)
+3. <작명/> 사용
+
+NextJS는 컴포넌트 종류가 2개이다.
+> server component
+> client component
+
+아무데서나 대충 만든 컴포넌트는 server component
+
+.js 파일 맨 위에 'use client'를 적고 컴포넌트를 작성하면 client component가 된다.
+
+특징은 다음과 같다.
+- server component에는 자바스크립트 기능을 넣을 수 없다.
+- 반면 client component에는 자바스크립트 기능을 넣거나 useState, useEffect 등을 사용할 수 있다.
+- 다만 server component는 로딩 속도가 매우 빠르다는 장점이 있다.
+- server component는 검색엔진 노출에 이점이 있다.
+- client component는 자바스크립트가 많이 필요하기 때문에 로딩 속도가 느리다.
+- client component는 hydration 작업 때문에 로딩 속도가 느려진다.
+> hydration 작업: html을 유저에게 보낸 후에 자바스크립트로 html을 다시 읽고 분석하는 일
+- 따라서 큰 페이지는 server component, JS 기능 필요한 곳만 client component로 만드는 것이 NextJS를 사용하는 의미가 있는 것이다.
+
+# 8. export
+변수나 함수를 다른 파일에 빼 놓고 불러와서 사용하고 싶다면 export를 사용해서 먼저 import 가능하도록 만들어야 한다.
+
+`let age = 20;`
+
+`export default age;`
+
+하지만 export default는 한 파일에 한 번밖에 사용할 수 없기 때문에, 만약 여러 개의 변수나 함수를 동시에 export하고 싶다면 `export {변수명 or 함수명}`을 사용하면 된다.
+
+`export {age, name}`
+
+다만 export할 때 중괄호를 사용했다면 import 할 때에도 중괄호를 붙여야 한다. 또 export한 변수명을 그대로 import해야 한다.
+
+`import {age, name} from './data.js'`
+
