@@ -12,3 +12,9 @@ Home에서 원하는 대로 HTML 태그와 css를 작성하여 메인 화면 꾸
 - 태그 클래스를 지정하는 경우 className=""으로 할 것
 - 변수를 사용할 때에는 {} 중괄호에 넣으면 됨
 # 3. 다른 페이지 만들기
+URL로 페이지를 나누는 행위를 Routing이라고 함. localhost:3000/main 이런 것
+1. app폴더 안에 폴더 생성
+2. 그 안에 page.js 생성
+3. page.js에 html을 사용하여 꾸미기
+
+이 때 app 하위에 생성한 폴더의 이름이 url이 된다. 폴더 이름이 main이면 그 안에 있는 page.js는 localhost:3000/main 접속 시 보여지는 것
